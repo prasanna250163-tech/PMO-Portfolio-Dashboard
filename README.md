@@ -1,6 +1,7 @@
 # PMO Portfolio Dashboard (Power BI)
 
-<img width="1502" height="767" alt="image" src="https://github.com/user-attachments/assets/e4088092-7d77-4cec-b426-a5cbdba36b0a" />
+<img width="1497" height="825" alt="image" src="https://github.com/user-attachments/assets/af6126bf-502a-4025-89ad-9b5982e25b50" />
+
 
 
 A three-page Power BI dashboard that gives leadership one view of portfolio health, capital planning and PR/PO spend control, built on a **fictional** PMO dataset. Built as a practice project for a Program Management Office role.
@@ -70,6 +71,6 @@ Row counts after cleaning: Projects 36, Budget 135, PR_PO 126, Milestones 180, R
 - Items flagged in the log were not corrected because the correct value cannot be known without the data owner.
 
 ## Files
-- `[PMO Dashboard.pbix](https://github.com/prasanna250163-tech/PMO-Portfolio-Dashboard/blob/main/PMO_PR_PO.pbix)`: the Power BI report
+- `PMO Dashboard.pbix`: the Power BI report
 - `PMO Dashboard.pdf`: exported pages
 - `PMO_Portfolio_Dataset.xlsx`: the fictional source data
