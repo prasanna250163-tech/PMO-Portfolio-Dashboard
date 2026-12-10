@@ -1,4 +1,6 @@
-# PMO-Portfolio-Dashboard
+PMO Portfolio Dashboard (Power BI)
+
+<img width="1492" height="771" alt="image" src="https://github.com/user-attachments/assets/cfa8b190-8362-4e6e-b73a-d9735b6d720e" />
 
 A three-page Power BI dashboard that gives leadership one view of portfolio health, capital planning and PR/PO spend control, built on a fictional PMO dataset. Built as a practice project for a Program Management Office role.
 
@@ -62,3 +64,7 @@ Fictional data; figures are illustrative.
 RAG thresholds are assumptions and would be agreed with stakeholders in a real PMO.
 Q4 FY26 actuals are still in progress, so actual is lower than forecast for that quarter.
 Items flagged in the log were not corrected because the correct value cannot be known without the data owner.
+Files
+PMO Dashboard.pbix: the Power BI report
+PMO Dashboard.pdf: exported pages
+PMO_Portfolio_Dataset.xlsx: the fictional source data
