@@ -70,6 +70,6 @@ Row counts after cleaning: Projects 36, Budget 135, PR_PO 126, Milestones 180, R
 - Items flagged in the log were not corrected because the correct value cannot be known without the data owner.
 
 ## Files
-- `PMO Dashboard.pbix`: the Power BI report
+- `[PMO Dashboard.pbix](https://github.com/prasanna250163-tech/PMO-Portfolio-Dashboard/blob/main/PMO_PR_PO.pbix)`: the Power BI report
 - `PMO Dashboard.pdf`: exported pages
 - `PMO_Portfolio_Dataset.xlsx`: the fictional source data
